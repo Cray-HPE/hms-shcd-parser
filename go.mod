@@ -1,8 +1,6 @@
 module github.com/Cray-HPE/hms-shcd-parser
 
-go 1.24.0
-
-toolchain go1.24.1
+go 1.25.0
 
 require (
 	github.com/namsral/flag v1.7.4-pre
@@ -21,5 +19,5 @@ require (
 	github.com/rogpeppe/go-internal v1.14.1 // indirect
 	github.com/shabbyrobe/xmlwriter v0.0.0-20230525083848-85336ec334fa // indirect
 	go.uber.org/multierr v1.11.0 // indirect
-	golang.org/x/text v0.23.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
